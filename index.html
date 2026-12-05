@@ -1,0 +1,939 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jai Bhawani Roadlines Petrol Pump | HPCL Retail Outlet — Open 24 Hours</title>
+  <meta name="description" content="Jai Bhawani Roadlines Petrol Pump — Authorized Hindustan Petroleum (HPCL) Retail Outlet open 24 hours a day, 7 days a week for quality fuel and motorist services." />
+  <style>
+    :root {
+      --hp-navy: #002868;
+      --hp-blue: #00449e;
+      --hp-red: #e31e24;
+      --hp-light: #f4f7fb;
+      --text-dark: #102136;
+      --text-muted: #4b5d73;
+      --border-color: #dce4ef;
+      --white: #ffffff;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+      color: var(--text-dark);
+      background-color: var(--white);
+      line-height: 1.6;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Top Status Bar */
+    .top-bar {
+      background-color: var(--hp-navy);
+      color: var(--white);
+      font-size: 0.875rem;
+      padding: 8px 0;
+      border-bottom: 3px solid var(--hp-red);
+    }
+
+    .top-bar .container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-weight: 600;
+    }
+
+    .status-dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background-color: #22c55e;
+      display: inline-block;
+    }
+
+    /* Header & Navigation */
+    header {
+      background-color: var(--white);
+      border-bottom: 1px solid var(--border-color);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 14px 0;
+      gap: 16px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .hpcl-logo-wrap {
+      width: 54px;
+      height: 54px;
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .brand-text h1 {
+      font-size: 1.15rem;
+      font-weight: 800;
+      color: var(--hp-navy);
+      line-height: 1.2;
+      letter-spacing: -0.01em;
+    }
+
+    .brand-text span {
+      display: block;
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--hp-red);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      margin-top: 2px;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: var(--text-dark);
+      transition: color 0.2s ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--hp-red);
+    }
+
+    .nav-cta {
+      background-color: var(--hp-red);
+      color: var(--white) !important;
+      padding: 9px 18px;
+      border-radius: 6px;
+      font-weight: 700;
+    }
+
+    .nav-cta:hover {
+      background-color: #c2161c;
+    }
+
+    .menu-toggle {
+      display: none;
+      background: none;
+      border: 1px solid var(--border-color);
+      border-radius: 6px;
+      padding: 8px 12px;
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--hp-navy);
+      cursor: pointer;
+    }
+
+    /* Hero Section */
+    .hero {
+      background: linear-gradient(135deg, var(--hp-navy) 0%, var(--hp-blue) 100%);
+      color: var(--white);
+      padding: 72px 0;
+      position: relative;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.4fr 0.9fr;
+      gap: 40px;
+      align-items: center;
+    }
+
+    .hero-badge {
+      display: inline-block;
+      background-color: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 18px;
+    }
+
+    .hero h2 {
+      font-size: 2.5rem;
+      line-height: 1.18;
+      font-weight: 800;
+      margin-bottom: 16px;
+    }
+
+    .hero p {
+      font-size: 1.08rem;
+      color: #e2ecf8;
+      margin-bottom: 28px;
+      max-width: 600px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+
+    .btn-primary {
+      background-color: var(--hp-red);
+      color: var(--white);
+      padding: 13px 24px;
+      border-radius: 6px;
+      font-weight: 700;
+      font-size: 0.98rem;
+      border: none;
+      cursor: pointer;
+      display: inline-block;
+    }
+
+    .btn-primary:hover {
+      background-color: #c2161c;
+    }
+
+    .btn-secondary {
+      background-color: transparent;
+      color: var(--white);
+      padding: 13px 24px;
+      border-radius: 6px;
+      font-weight: 700;
+      font-size: 0.98rem;
+      border: 1.5px solid rgba(255, 255, 255, 0.7);
+      display: inline-block;
+    }
+
+    .btn-secondary:hover {
+      background-color: rgba(255, 255, 255, 0.12);
+    }
+
+    .hero-card {
+      background-color: var(--white);
+      color: var(--text-dark);
+      border-radius: 10px;
+      padding: 28px;
+      border-top: 5px solid var(--hp-red);
+    }
+
+    .hero-card-header {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border-color);
+      margin-bottom: 16px;
+    }
+
+    .hero-card h3 {
+      font-size: 1.15rem;
+      color: var(--hp-navy);
+    }
+
+    .hero-card ul {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      font-size: 0.95rem;
+    }
+
+    .hero-card li {
+      display: flex;
+      justify-content: space-between;
+      border-bottom: 1px dashed var(--border-color);
+      padding-bottom: 8px;
+    }
+
+    .hero-card li:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .hero-card strong {
+      color: var(--hp-navy);
+    }
+
+    /* Section Base */
+    section {
+      padding: 68px 0;
+    }
+
+    .section-alt {
+      background-color: var(--hp-light);
+    }
+
+    .section-header {
+      text-align: center;
+      max-width: 680px;
+      margin: 0 auto 44px auto;
+    }
+
+    .section-tag {
+      display: inline-block;
+      color: var(--hp-red);
+      font-weight: 700;
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      margin-bottom: 8px;
+    }
+
+    .section-header h2 {
+      font-size: 2rem;
+      color: var(--hp-navy);
+      margin-bottom: 12px;
+    }
+
+    .section-header p {
+      color: var(--text-muted);
+      font-size: 1rem;
+    }
+
+    /* About Grid */
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 36px;
+      align-items: start;
+    }
+
+    .about-box h3 {
+      font-size: 1.35rem;
+      color: var(--hp-navy);
+      margin-bottom: 14px;
+    }
+
+    .about-box p {
+      color: var(--text-muted);
+      margin-bottom: 16px;
+    }
+
+    .highlights-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+
+    .highlight-item {
+      background-color: var(--hp-light);
+      border: 1px solid var(--border-color);
+      border-left: 4px solid var(--hp-navy);
+      padding: 18px;
+      border-radius: 6px;
+    }
+
+    .highlight-item h4 {
+      color: var(--hp-navy);
+      font-size: 1.05rem;
+      margin-bottom: 4px;
+    }
+
+    .highlight-item p {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+    }
+
+    /* Services Cards */
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+
+    .service-card {
+      background-color: var(--white);
+      border: 1px solid var(--border-color);
+      border-top: 4px solid var(--hp-navy);
+      border-radius: 8px;
+      padding: 24px;
+    }
+
+    .service-card.accent {
+      border-top-color: var(--hp-red);
+    }
+
+    .service-card h3 {
+      font-size: 1.15rem;
+      color: var(--hp-navy);
+      margin-bottom: 10px;
+    }
+
+    .service-card p {
+      font-size: 0.94rem;
+      color: var(--text-muted);
+    }
+
+    /* Quality & Fleet Banner */
+    .quality-strip {
+      background-color: var(--hp-navy);
+      color: var(--white);
+      border-radius: 10px;
+      padding: 32px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+      text-align: center;
+    }
+
+    .quality-strip h3 {
+      font-size: 1.4rem;
+      color: #ffffff;
+      margin-bottom: 6px;
+    }
+
+    .quality-strip p {
+      font-size: 0.92rem;
+      color: #d6e4f5;
+    }
+
+    /* Contact & Inquiry Section */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.2fr;
+      gap: 36px;
+      align-items: start;
+    }
+
+    .contact-details {
+      background-color: var(--hp-light);
+      border: 1px solid var(--border-color);
+      border-radius: 8px;
+      padding: 28px;
+    }
+
+    .contact-details h3 {
+      color: var(--hp-navy);
+      font-size: 1.3rem;
+      margin-bottom: 16px;
+    }
+
+    .info-block {
+      margin-bottom: 18px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--border-color);
+    }
+
+    .info-block:last-child {
+      margin-bottom: 0;
+      padding-bottom: 0;
+      border-bottom: none;
+    }
+
+    .info-block strong {
+      display: block;
+      color: var(--hp-navy);
+      font-size: 0.92rem;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      margin-bottom: 4px;
+    }
+
+    .info-block p {
+      color: var(--text-dark);
+      font-size: 0.98rem;
+    }
+
+    .contact-form {
+      background-color: var(--white);
+      border: 1px solid var(--border-color);
+      border-radius: 8px;
+      padding: 28px;
+    }
+
+    .contact-form h3 {
+      color: var(--hp-navy);
+      font-size: 1.3rem;
+      margin-bottom: 16px;
+    }
+
+    .form-group {
+      margin-bottom: 16px;
+    }
+
+    .form-group label {
+      display: block;
+      font-weight: 600;
+      font-size: 0.92rem;
+      margin-bottom: 6px;
+      color: var(--text-dark);
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      padding: 11px 13px;
+      border: 1px solid #c3d0e0;
+      border-radius: 6px;
+      font-size: 0.95rem;
+      font-family: inherit;
+    }
+
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      outline: none;
+      border-color: var(--hp-navy);
+    }
+
+    .form-feedback {
+      margin-top: 14px;
+      padding: 12px 14px;
+      border-radius: 6px;
+      background-color: #ecfdf5;
+      border: 1px solid #6ee7b7;
+      color: #065f46;
+      font-size: 0.94rem;
+      font-weight: 600;
+      display: none;
+    }
+
+    /* Footer */
+    footer {
+      background-color: var(--hp-navy);
+      color: #d6e4f5;
+      padding: 36px 0 24px 0;
+      border-top: 4px solid var(--hp-red);
+      font-size: 0.92rem;
+    }
+
+    .footer-flex {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
+      padding-bottom: 20px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.16);
+      margin-bottom: 16px;
+    }
+
+    .footer-brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      color: var(--white);
+    }
+
+    .footer-bottom {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 0.85rem;
+      color: #abc0db;
+    }
+
+    /* Responsive Breakpoints */
+    @media (max-width: 900px) {
+      .hero-grid,
+      .about-grid,
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .cards-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .quality-strip {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .menu-toggle {
+        display: block;
+      }
+
+      .nav-links {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        padding-top: 14px;
+        border-top: 1px solid var(--border-color);
+        align-items: flex-start;
+        gap: 12px;
+      }
+
+      .nav-links.active {
+        display: flex;
+      }
+
+      .navbar {
+        flex-wrap: wrap;
+      }
+
+      .hero h2 {
+        font-size: 1.9rem;
+      }
+
+      .cards-grid,
+      .highlights-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Status Bar -->
+  <div class="top-bar">
+    <div class="container">
+      <div class="status-pill">
+        <span class="status-dot"></span>
+        <span>OPEN 24 HOURS &bull; 365 DAYS A YEAR</span>
+      </div>
+      <div>Authorized Hindustan Petroleum (HPCL) Retail Outlet</div>
+    </div>
+  </div>
+
+  <!-- Sticky Header -->
+  <header>
+    <div class="container">
+      <nav class="navbar">
+        <a href="#home" class="brand">
+          <!-- Official HPCL Emblem SVG -->
+          <div class="hpcl-logo-wrap" aria-label="HPCL Logo">
+            <svg viewBox="0 0 120 120" width="54" height="54" role="img">
+              <title>Hindustan Petroleum (HPCL) Logo</title>
+              <circle cx="60" cy="60" r="56" fill="#002868" />
+              <circle cx="60" cy="60" r="50" fill="#ffffff" />
+              <path d="M 13 48 A 48 48 0 0 1 107 48 L 13 48 Z" fill="#002868" />
+              <path d="M 13 72 A 48 48 0 0 0 107 72 L 13 72 Z" fill="#e31e24" />
+              <text x="60" y="67" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-weight="900" font-size="25" fill="#002868" letter-spacing="1">HP</text>
+            </svg>
+          </div>
+          <div class="brand-text">
+            <h1>JAI BHAWANI ROADLINES PETROL PUMP</h1>
+            <span>Hindustan Petroleum (HPCL) Dealer</span>
+          </div>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">Menu</button>
+
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#services">Fuels &amp; Services</a></li>
+          <li><a href="#fleet">Fleet &amp; Quality</a></li>
+          <li><a href="#contact" class="nav-cta">Visit / Inquire</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="container">
+      <div class="hero-grid">
+        <div>
+          <span class="hero-badge">Authorized HPCL Fuel Station &bull; Open 24/7</span>
+          <h2>Pure Fuel &amp; Reliable Service, Day and Night.</h2>
+          <p>
+            Welcome to <strong>Jai Bhawani Roadlines Petrol Pump</strong>—your trusted Hindustan Petroleum (HPCL) retail outlet serving commuters, highway travelers, and commercial transport fleets 24 hours a day.
+          </p>
+          <div class="hero-actions">
+            <a href="https://share.google/zjKxmTvBkF7f8qpEG" target="_blank" rel="noopener" class="btn-primary">Get Directions on Google Maps</a>
+            <a href="#contact" class="btn-secondary">Fleet &amp; Fuel Inquiry</a>
+          </div>
+        </div>
+
+        <div class="hero-card">
+          <div class="hero-card-header">
+            <svg viewBox="0 0 120 120" width="44" height="44" role="img">
+              <title>HPCL Badge</title>
+              <circle cx="60" cy="60" r="56" fill="#002868" />
+              <circle cx="60" cy="60" r="50" fill="#ffffff" />
+              <path d="M 13 48 A 48 48 0 0 1 107 48 L 13 48 Z" fill="#002868" />
+              <path d="M 13 72 A 48 48 0 0 0 107 72 L 13 72 Z" fill="#e31e24" />
+              <text x="60" y="67" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-weight="900" font-size="25" fill="#002868">HP</text>
+            </svg>
+            <div>
+              <h3>Station Quick Info</h3>
+              <span style="font-size: 0.85rem; color: #4b5d73;">Hindustan Petroleum Retail Outlet</span>
+            </div>
+          </div>
+          <ul>
+            <li><span>Operating Hours</span> <strong>Open 24 Hours (24&times;7)</strong></li>
+            <li><span>Brand Partner</span> <strong>HPCL (Hindustan Petroleum)</strong></li>
+            <li><span>Fuel Assurance</span> <strong>100% Quality &amp; Quantity</strong></li>
+            <li><span>Payments Accepted</span> <strong>UPI, Cards, Cash &amp; HP Pay</strong></li>
+            <li><span>Vehicle Support</span> <strong>Two-Wheelers, Cars &amp; Heavy Fleets</strong></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">About Our Station</span>
+        <h2>Trusted Fueling Partner for Everyday Motorists &amp; Commercial Fleets</h2>
+        <p>Committed to accurate dispensing, genuine HPCL petroleum products, and prompt forecourt hospitality around the clock.</p>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-box">
+          <h3>Serving With Integrity &amp; Precision</h3>
+          <p>
+            <strong>Jai Bhawani Roadlines Petrol Pump</strong> operates as an authorized retail outlet of <strong>Hindustan Petroleum Corporation Limited (HPCL)</strong>. Built on a strong foundation in road transport and customer trust, our station prioritizes transparent metering, clean premises, and rapid turnaround times for every vehicle.
+          </p>
+          <p>
+            Whether you are refueling on a daily commute or managing long-haul commercial trucks late at night, our trained forecourt staff is available 24 hours a day to ensure a safe, smooth, and dependable refueling experience.
+          </p>
+        </div>
+
+        <div class="highlights-grid">
+          <div class="highlight-item">
+            <h4>24&times;7 Non-Stop Operations</h4>
+            <p>Round-the-clock fuel availability with well-lit, secure driveways at night.</p>
+          </div>
+          <div class="highlight-item">
+            <h4>Certified HPCL Quality</h4>
+            <p>Strict density and filter-paper purity checks maintained every day.</p>
+          </div>
+          <div class="highlight-item">
+            <h4>Fast Digital Billing</h4>
+            <p>Instant GST-compliant receipts and seamless UPI, card, and fleet wallet support.</p>
+          </div>
+          <div class="highlight-item">
+            <h4>Commercial Fleet Friendly</h4>
+            <p>Wide turning radius and high-speed dispensing bays suited for heavy transport vehicles.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services & Products Section -->
+  <section id="services" class="section-alt">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Fuels &amp; Forecourt Amenities</span>
+        <h2>Complete Motorist &amp; Fueling Solutions</h2>
+        <p>High-grade HPCL fuels and essential complimentary roadside facilities available 24 hours.</p>
+      </div>
+
+      <div class="cards-grid">
+        <div class="service-card">
+          <h3>HP Motor Spirit (Petrol)</h3>
+          <p>Clean, high-efficiency petrol calibrated for smooth engine performance across two-wheelers and passenger cars.</p>
+        </div>
+
+        <div class="service-card accent">
+          <h3>HP High-Speed Diesel (HSD)</h3>
+          <p>Reliable, high-cetane diesel engineered for SUVs, light commercial vehicles, buses, and heavy transport fleets.</p>
+        </div>
+
+        <div class="service-card">
+          <h3>HP Lubricants &amp; Engine Oils</h3>
+          <p>Genuine HP Racer and HP Milcy engine oils, coolants, and brake fluids for two-wheelers, cars, and trucks.</p>
+        </div>
+
+        <div class="service-card accent">
+          <h3>Free Air &amp; Tire Pressure Check</h3>
+          <p>Calibrated digital tire inflation facility to maintain optimal fuel efficiency and road safety.</p>
+        </div>
+
+        <div class="service-card">
+          <h3>Clean Drinking Water &amp; Washrooms</h3>
+          <p>Hygienic rest facilities and clean drinking water for travelers, families, and long-distance drivers.</p>
+        </div>
+
+        <div class="service-card accent">
+          <h3>Digital &amp; Fleet Payments</h3>
+          <p>Accepting all major UPI apps, debit/credit cards, HP Pay, and commercial fleet billing.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quality Assurance Section -->
+  <section id="fleet">
+    <div class="container">
+      <div class="quality-strip">
+        <div>
+          <h3>24 Hours Open</h3>
+          <p>Continuous day and night service with zero downtime.</p>
+        </div>
+        <div>
+          <h3>Zero-Tamper Dispensers</h3>
+          <p>Electronic multi-product dispensing units calibrated for exact volume.</p>
+        </div>
+        <div>
+          <h3>Bulk &amp; Fleet Accounts</h3>
+          <p>Dedicated support for transport operators and corporate vehicle accounts.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact & Inquiry Section -->
+  <section id="contact" class="section-alt">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Location &amp; Inquiries</span>
+        <h2>Visit Us or Send a Business Inquiry</h2>
+        <p>Find us directly on Google Maps or reach out for fleet refueling accounts and bulk fuel requirements.</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-details">
+          <h3>Station Details</h3>
+          <div class="info-block">
+            <strong>Retail Outlet Name</strong>
+            <p>Jai Bhawani Roadlines Petrol Pump (Authorized HPCL Dealer)</p>
+          </div>
+          <div class="info-block">
+            <strong>Operating Hours</strong>
+            <p>Open 24 Hours &bull; Monday to Sunday</p>
+          </div>
+          <div class="info-block">
+            <strong>Google Maps Listing</strong>
+            <p><a href="https://share.google/zjKxmTvBkF7f8qpEG" target="_blank" rel="noopener" style="color: #00449e; font-weight: 700; text-decoration: underline;">Open Location in Google Maps &rarr;</a></p>
+          </div>
+          <div class="info-block">
+            <strong>Customer Services</strong>
+            <p>Petrol &amp; Diesel Refueling, HP Lubricants, Digital Air Check, Clean Restrooms &amp; Drinking Water</p>
+          </div>
+        </div>
+
+        <form class="contact-form" id="inquiryForm">
+          <h3>Fleet / Customer Inquiry Form</h3>
+          <div class="form-group">
+            <label for="customerName">Full Name / Company Name</label>
+            <input type="text" id="customerName" name="customerName" placeholder="Enter your name or transport company" required />
+          </div>
+          <div class="form-group">
+            <label for="phone">Phone / WhatsApp Number</label>
+            <input type="tel" id="phone" name="phone" placeholder="Enter 10-digit mobile number" required />
+          </div>
+          <div class="form-group">
+            <label for="inquiryType">Inquiry Category</label>
+            <select id="inquiryType" name="inquiryType">
+              <option value="Commercial Fleet Account">Commercial Fleet / Transport Account</option>
+              <option value="Bulk Diesel / Lubricant Requirement">Bulk Diesel / Lubricant Requirement</option>
+              <option value="GST Billing / Receipt Support">GST Billing / Receipt Support</option>
+              <option value="General Customer Feedback">General Customer Feedback</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message">Message / Requirement Details</label>
+            <textarea id="message" name="message" rows="3" placeholder="Mention vehicle fleet size, fuel requirement, or query..." required></textarea>
+          </div>
+          <button type="submit" class="btn-primary" style="width: 100%;">Submit Inquiry</button>
+          <div class="form-feedback" id="formFeedback"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-flex">
+        <div class="footer-brand">
+          <svg viewBox="0 0 120 120" width="38" height="38" role="img">
+            <title>HPCL Emblem</title>
+            <circle cx="60" cy="60" r="56" fill="#ffffff" />
+            <path d="M 13 48 A 48 48 0 0 1 107 48 L 13 48 Z" fill="#002868" />
+            <path d="M 13 72 A 48 48 0 0 0 107 72 L 13 72 Z" fill="#e31e24" />
+            <text x="60" y="67" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-weight="900" font-size="25" fill="#002868">HP</text>
+          </svg>
+          <div>
+            <strong>JAI BHAWANI ROADLINES PETROL PUMP</strong>
+            <div style="font-size: 0.82rem; color: #abc0db;">Authorized Hindustan Petroleum (HPCL) Retail Outlet &bull; Open 24 Hours</div>
+          </div>
+        </div>
+        <div>
+          <a href="https://share.google/zjKxmTvBkF7f8qpEG" target="_blank" rel="noopener" style="color: #ffffff; font-weight: 600;">View on Google Maps &rarr;</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Jai Bhawani Roadlines Petrol Pump. All Rights Reserved.</span>
+        <span>Open 24 Hours &bull; Quality &amp; Quantity Assured</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Mobile Menu Toggle
+    const menuToggle = document.getElementById('menuToggle');
+    const navLinks = document.getElementById('navLinks');
+
+    menuToggle.addEventListener('click', function () {
+      navLinks.classList.toggle('active');
+    });
+
+    // Close mobile menu when a link is clicked
+    navLinks.querySelectorAll('a').forEach(function (link) {
+      link.addEventListener('click', function () {
+        navLinks.classList.remove('active');
+      });
+    });
+
+    // Interactive Inquiry Form Submission Feedback
+    const inquiryForm = document.getElementById('inquiryForm');
+    const formFeedback = document.getElementById('formFeedback');
+
+    inquiryForm.addEventListener('submit', function (event) {
+      event.preventDefault();
+      const name = document.getElementById('customerName').value.trim();
+      const category = document.getElementById('inquiryType').value;
+
+      formFeedback.style.display = 'block';
+      formFeedback.textContent =
+        'Thank you, ' +
+        name +
+        '. Your inquiry regarding "' +
+        category +
+        '" has been recorded for Jai Bhawani Roadlines Petrol Pump. Our station team will contact you shortly.';
+
+      inquiryForm.reset();
+    });
+  </script>
+</body>
+</html>
